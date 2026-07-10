@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Café in Paris</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="pictures/logo.png">
+</head>
+<body>
+<!-- navbar -->
+<nav id="myNav" class="topnav">
+    <img class="logo" src="pictures/logo.png" alt="logo">
+
+    <a class="item start namemobile" href="#home" onclick="myFunctionMobile()"><span class="name">Café in Paris</span></a>
+
+        <div id="myLinks">
+            <a class="item" href="#about" onclick="myFunctionMobile()">Über Uns</a>
+            <a class="item" href="#our-menu" onclick="myFunctionMobile()">Menü</a>
+            <a class="item" href="#assortment" onclick="myFunctionMobile()">Unser Sortiment</a>
+            <a class="item" href="#order" onclick="myFunctionMobile()">Reservierung</a>
+            <a class="item" href="#kontakt" onclick="myFunctionMobile()">Kontakte</a>
+        </div>
+
+    <div>
+        <a href="javascript:void(0);" class="icon" onclick="myFunction()">
+            <i class="fa fa-bars"></i>
+        </a>
+    </div>
+</nav>
+
+
+
+<!-- home -->
+<section class="home homeone" id="home">
+    <div class="content">
+        <h3 data-aos="fade-right" data-aos-duration="3000" data-aos-delay="500">Französische Kaffeespezialitäten, dazu eine kleine Auswahl an
+            Herzhaftem Menü & Hausgemachten Backwaren<span> Café in Paris</span></h3>
+        <a href="#our-menu"><button class="btn" data-aos="fade-right" data-aos-duration="3000" data-aos-delay="1500">Zum Menü</button></a>
+    </div>
+
+    <div class="image" data-aos="fade-left" data-aos-duration="3000" data-aos-delay="3000">
+        <img class="imgmobile" src="pictures/cafe.jpg" width="500" height="500" alt="main image">
+    </div>
+</section>
+
+
+
+<!-- service  -->
+<section class="service-block">
+    <div class="pre-int">
+        <img src="pictures/turm.png" alt="Our history">
+        <h4>ATMOSPHÄRE</h4>
+        <p>Französisches Vibe</p>
+    </div>
+
+    <div class="pre-int">
+        <img src="pictures/angebote.png" alt="Our products">
+        <h4>UNSERE ANGEBOTE</h4>
+        <p>Frühstück, Mittagessen, Brunch, <br> Abends geschlossen</p>
+    </div>
+
+    <div class="pre-int">
+        <img src="pictures/sevice.png" alt="Our values">
+        <h4>UNSERE DIENSTE</h4>
+        <p>Catering-Service</p>
+    </div>
+
+    <div class="pre-int">
+        <img src="pictures/wallet.png" alt="Our values">
+        <h4>BEZAHLUNG</h4>
+        <p>Bargeld, Visa, Mastercard, <br> Debitkarte</p>
+    </div>
+</section>
+
+
+
+<!-- über uns  -->
+<section class="about homeone" id="about">
+    <div class="image" data-aos="fade-right"></div>
+
+    <div class="content">
+        <h3 data-aos="fade-left" data-aos-duration="1500" data-aos-delay="500"><span>Über Uns</span></h3>
+        <p data-aos="fade-left" data-aos-duration="1500" data-aos-delay="1000">Das Café in Paris steht seit 1991 für Guten Geschmack und Qualität! Für unsere Qualität und unseren Geschmack haben wir ein ganz einfaches Rezept: eine gute Portion Geselligkeit, eine entspannte Atmosphäre und Hausgemachtes Gebäck!</p>
+        <p data-aos="fade-left" data-aos-duration="1500" data-aos-delay="1500">Mit Café in Paris bringen wir ein stück Frankreich zu Euch nach Hause!</p>
+    </div>
+</section>
+
+
+
+<!-- menü  -->
+<section class="menu homeone" id="our-menu">
+    <h3 class="heading">Menü</h3>
+
+    <div class="image-menu" data-aos="zoom-in" data-aos-duration="3000">
+        <img src="pictures/menu.jpg" alt="" class="img-menu">
+    </div>
+</section>
+
+
+
+<!-- sortiment  -->
+<section class="assortment" id="assortment">
+    <div>
+        <h2 class="sort">SORTIMENT</h2>
+    </div>
+
+    <div class="assortment-container">
+        <img id="prev-btn" src="pictures/back.png" alt="Prev arrow" width="35px" height="35px">
+
+            <div class="assort-big-wrapper">
+                <div class="assortment-wrapper">
+                    <div class="category">
+                        <img class="img-category" data-aos="scale-image" data-aos="ease-out" src="pictures/cake.jpg" alt="b-day cake">
+                        <h3 class="namesort">B-Day Kuchen</h3>
+                    </div>
+
+                    <div class="category">
+                        <img class="img-category" data-aos="scale-image" data-aos="ease-out" src="pictures/koffee.jpg" alt="kaffe sortiment">
+                        <h3 class="namesort">Kaffee</h3>
+                    </div>
+
+                    <div class="category">
+                        <img class="img-category" data-aos="scale-image" data-aos="ease-out" src="pictures/mac.jpg" alt="macaroons">
+                        <h3 class="namesort">Macaroons</h3>
+                    </div>
+
+                    <div class="category">
+                        <img class="img-category" data-aos="scale-image" data-aos="ease-out" src="pictures/crois.jpg" alt="croissons">
+                        <h3 class="namesort">Croissants</h3>
+                    </div>
+
+                    <div class="category">
+                        <img class="img-category" data-aos="scale-image" data-aos="ease-out" src="pictures/torte.jpg" alt="torte">
+                        <h3 class="namesort">Kuchen</h3>
+                    </div>
+
+                    <div class="category">
+                        <img class="img-category" data-aos="scale-image" data-aos="ease-out" src="pictures/donat.jpg" alt="doughnuts">
+                        <h3 class="namesort">Doughnuts</h3>
+                    </div>
+                </div>
+            </div>
+        <img id="next-btn" src="pictures/next.png" alt="Next arrow" width="35px" height="35px">
+    </div>
+
+    <div class="count-category">
+        <div class="dot active"></div>
+        <div class="dot"></div>
+        <div class="dot"></div>
+        <div class="dot"></div>
+        <div class="dot"></div>
+        <div class="dot"></div>
+    </div>
+</section>
+
+
+
+<!-- reservierung  -->
+<section class="order" id="order">
+    <div class="book" id="book">
+        <h2 class="bookres">Reservier Dein Tisch</h2>
+        <div class="bookdiv">
+            <select id="persons">
+                <option value="">Personenanzahl wählen</option>
+                <option value="1">1 Person</option>
+                <option value="2">2 Personen</option>
+                <option value="3">3 Personen</option>
+                <option value="4">4 Personen</option>
+                <option value="5">5 Personen</option>
+                <option value="6">6 Personen</option>
+                <option value="7">7 Personen</option>
+                <option value="8">8 Personen</option>
+            </select>
+            <input type="date" id="booking-date">
+            <select id="booking-time">
+                <option value="">Uhrzeit wählen</option>
+                <option value="10:00">10:00 Uhr</option>
+                <option value="10:30">10:30 Uhr</option>
+                <option value="11:00">11:00 Uhr</option>
+                <option value="11:30">11:30 Uhr</option>
+                <option value="12:00">12:00 Uhr</option>
+                <option value="12:30">12:30 Uhr</option>
+                <option value="13:00">13:00 Uhr</option>
+                <option value="13:30">13:30 Uhr</option>
+                <option value="14:00">14:00 Uhr</option>
+                <option value="14:30">14:30 Uhr</option>
+                <option value="15:00">15:00 Uhr</option>
+                <option value="15:30">15:30 Uhr</option>
+                <option value="16:00">16:00 Uhr</option>
+                <option value="16:30">16:30 Uhr</option>
+                <option value="17:00">17:00 Uhr</option>
+                <option value="17:30">17:30 Uhr</option>
+                <option value="18:00">18:00 Uhr</option>
+                <option value="18:30">18:30 Uhr</option>
+            </select>
+        </div>
+        <button id="btn-table" type="button" class="btn btn-danger">BUCHEN</button>
+        <p id="booking-message"></p>
+    </div>
+</section>
+
+
+
+<!-- footer  -->
+<section id="kontakt">
+    <div class="footer">
+        <div class="box-container">
+            <div class="box">
+                <h3>Café in Paris</h3>
+                <p>Wie haben jeden Tag geöffnet. Sie können einen Tisch bei uns Online oder Telefonisch reservieren. Wir freuen uns Sie als Gast bei uns begrüßen zu dürfen!</p>
+                <p><i class="fas fa-map-marker-alt"></i>Germany, Berlin | <i class="fas fa-envelope"></i>caféinparis@gmx.de | <i class="fas fa-phone"></i> +49 222-12345678 </p>
+                <br>
+            </div>
+        </div>
+    <h1 class="credit">Alle Bilder wurden aus offenen Informationsquellen https://www.pinterest.com/ - https://www.freepik.com/backgrounds zitiert und hier ausschließlich zu Informationszwecken präsentiert!</h1>
+    </div>
+</section>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.10.4/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.10.4/TextPlugin.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

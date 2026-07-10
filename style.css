@@ -1,0 +1,622 @@
+/* scrolllinie rechts */
+:root{
+    --green:#b2ae7a;
+    --dark: #6e773d;
+}
+
+*{
+    font-family: 'Dancing Script', cursive;
+    margin:0; padding:0;
+    box-sizing: border-box;
+    text-decoration: none;
+    outline: none; border:none;
+    text-transform: capitalize;
+    transition:all .2s linear;
+}
+
+
+/* navbar */
+.topnav {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items:center;
+    top: 20px;
+    left: 0;
+    text-align: center;
+    width: 100%;
+}
+
+.topnav #myLinks {
+    display: none;
+    margin-right: 100px;
+}
+
+.icon {
+    display: block;
+    position: absolute;
+    right: 55px;
+    top: 45px;
+    color: black;
+    text-align: center;
+    object-position: center;
+    padding: 20px 15px;
+    text-decoration: none;
+    font-size: 20px;
+    align-self: baseline;
+}
+
+.topnav a:hover {
+    color: #b2ae7a;
+}
+
+.name {
+    font-family: 'Dancing Script', cursive;
+    font-size: 75px;
+    color: #6e773d;
+}
+
+.logo {
+    margin: 3px 0 28px 45px;
+    width: 120px;
+}
+
+.start {
+    margin-right: auto;
+}
+
+.item {
+    width: 30%;
+    color: black;
+    text-align: center;
+    object-position: center ;
+    padding: 20px 15px 0 0;
+    text-decoration: none;
+    font-size: 2.5rem;
+    align-self: baseline;
+    font-family: 'Dancing Script', cursive;
+} 
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+
+/* home */
+html{
+    font-size: 62.5%;
+    overflow-x: hidden;
+}
+
+body{
+    overflow-x: hidden;
+}
+
+html::-webkit-scrollbar{
+    width:1.4rem;
+}
+
+html::-webkit-scrollbar-track{
+    background: var(--dark);
+}
+
+html::-webkit-scrollbar-thumb{
+    background:var(--green);
+}
+
+.homeone{
+    min-height: 80vh;
+    padding:1rem 10%;
+}
+
+.btn{
+    font-size: 1.5rem;
+    padding:1rem 10rem;
+    border-radius: 4rem;
+    margin-top: 5rem;
+    background-color:#b2ae7a;
+    cursor: pointer;
+    border:.2rem solid #6e773d;
+}
+
+.btn:hover{
+    background: #6e773d;
+    color: white;
+}
+
+.home{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    z-index: 0;
+    overflow: hidden;
+}
+
+.home img{
+    width:100%;
+}
+
+.home .content{
+    flex:1 1 30rem;
+    text-align: center;
+}
+
+span {
+    color: #6e773d;
+}
+
+
+/* service */
+.service-block {
+    background:linear-gradient(rgba(255,255,255,.7),rgba(255,255,255,.7)), url(pictures/bg.jpg) no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 25vh;
+    padding:1rem 10%;
+    padding-top: 8.5rem;
+    display: flex;
+    justify-content: space-around;
+    margin-top: 70px;
+    background-color: rgba(193, 163, 163, .3);
+    padding: 40px;
+}
+
+.pre-int {
+    text-align: center;
+}
+
+.pre-int img {
+    width: 60px;
+    height: 60px;
+}
+
+.pre-int p {
+    color: black;
+    margin-bottom: 0;
+    font-size: 22px;
+}
+
+h4 {
+    color: #6e773d;
+    font-family: 'Dancing Script', cursive;
+    font-size: 25px;
+    padding: 20px 0;
+    margin: 0;
+}
+
+
+/* über uns */
+.about{
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.about .image{
+    flex:1 1 40rem;
+    height:40rem;
+    background:url(pictures/about.jpg), no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-blend-mode: screen;
+    border-radius: 1rem;
+}
+
+.about .content{
+    flex:1 1 30rem;
+    padding-left: 5rem;
+}
+
+h3{
+    font-size: 4rem;
+}
+
+p{
+    font-size: 2rem;
+    line-height: 1.8;
+    padding:1rem 0;
+}
+
+
+/* menu */
+.heading{
+    text-align: center;
+    font-size: 5rem;
+    padding:0 .5rem;
+    margin: 4rem 0;
+} 
+
+.menu{
+    background:linear-gradient(rgba(255,255,255,.7),rgba(255,255,255,.7)), url(pictures/bg.jpg) no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.image-menu {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 5%;
+}
+
+.img-menu{
+    width: 70%;
+}
+
+
+/* sortiment */
+.assortment {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.assortment-container, .assortment-big-wrapper, .assortment-wrapper {
+    display: flex;
+    align-items: center;
+}
+
+.assort-big-wrapper {
+    width: 100%;
+    overflow: hidden;
+}
+
+.assortment-container {
+    padding: 30px 100px 10px 80px;
+    justify-content: center;
+    width: 100%;
+}
+
+.assortment-wrapper {
+    justify-content: flex-start;
+    max-width: 100%;
+    margin: 0;
+}
+
+#prev-btn, #next-btn {
+    margin: 0 19.5px;
+}
+
+.category {
+    overflow: hidden;
+    max-width: 33%;
+    padding: 15px 15px 25px 15px;
+    border: 1px solid #252323;
+    border-radius: 27px;
+    background-color: #fefef8;
+}
+
+.img-category {
+    width: 100%;
+    overflow: hidden;
+}
+
+[data-aos="scale-image"] {
+    transform: scale(1.5, 1.5);
+    opacity: 0.2;
+}
+
+[data-aos="scale-image"].aos-animate {
+    transform: scale(1, 1);
+    opacity: 1;
+}
+
+.count-category {
+    display: flex;
+    margin: 10px;
+}
+
+.dot {
+    width: 7px;
+    height: 7px;
+    background-color: #b2ae7a;
+    padding: 7px;
+    border-radius: 50%;
+    margin: 5px;
+}
+
+.active {
+    background-color: #6e773d;
+}
+
+.sort {
+    text-align: center;
+    margin-top: 100px;
+    font-family: 'Dancing Script', cursive;
+    color: #6e773d;
+    font-size: 45px;
+}
+
+.namesort {
+    padding-top: 15px;
+    color: #b2ae7a;
+    font-weight: bold;
+    font-size: 30px;
+}
+
+
+/* reservierung */
+.order{
+    background:linear-gradient(rgba(255,255,255,.7),rgba(255,255,255,.7)), url(pictures/bg.jpg) no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.book {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 50px 60px 0 60px;
+    padding: 70px 0;
+    min-height: 520px;
+}
+
+.book .bookres {
+    margin: 0;
+    padding-top: 50px;
+    font-size: 40px;
+}
+
+.book .bookdiv {
+    display: flex;
+    justify-content: center;
+    margin-top: 60px;
+    margin-left: 1.1%;
+}
+
+select, input, textarea {
+    font-family: 'Dancing Script', cursive;
+    border: 3px solid #6e773d;
+    border-radius: 5px;
+    background-color: white;
+    font-size: 18px;
+}
+
+input {
+    padding: 0 80px;
+    background:#fefef8 ;
+    
+}
+
+select {
+    margin: 0 5px;
+    padding: 15px 60px;
+    background:#fefef8 ;
+    
+}
+
+#btn-table {
+    width: 300px;
+    margin-top: 80px;
+    font-weight: bold;
+    border-color: #6e773d;
+    color: black;
+    background-color: #b2ae7a;
+    width: 300px;
+}
+
+#booking-message {
+    text-align: center;
+    font-size: 2rem;
+    margin-top: 2rem;
+    min-height: 2.5rem;
+}
+
+
+/* footer */
+.footer .box-container .box{
+    flex:1 1 15rem;
+    margin:2rem;
+}
+
+.footer .box-container .box h3{
+    font-size: 2.5rem;
+    color:#b2ae7a;
+    padding:1.5rem 0;
+    font-weight: normal;
+    text-align: center;
+}
+
+.footer .box-container .box p{
+    font-size: 1.9rem;
+    color:#373336;
+    padding:1rem 0;
+    text-align: center;
+    text-transform: none;
+}
+
+.footer .box-container .box p i{
+    padding-right: .5rem;
+    color:var(--green);
+}
+
+.footer .credit{
+    font-size: 1.1rem;
+    text-align: center;
+    padding-bottom: 1rem;
+    font-weight: normal;
+    letter-spacing: .1rem;
+}
+
+/* mobile  */
+@media all and (max-width:900px) {
+    .namesort {
+        font-size: 22px;
+    }
+
+    .assortment-container {
+        padding: 30px 40px 10px 40px;
+    }
+}
+
+@media all and (max-width:800px){
+    .content {
+        margin-top: 50px;  
+    }
+
+    .name {
+        font-size: 25px;  
+    }
+
+    .logo {
+        width: 60px;
+        margin-left: 15px;
+        margin-top: 15px;
+    }
+
+    .imgmobile {
+        margin-top: 25px; 
+    }
+
+    p {
+        font-size: 30px;
+    }
+
+    .service-block {
+        flex-direction: column;
+    }
+
+    .pre-int {
+        text-align: center;
+        margin: 20px;
+        background-color: #fefef8;
+    }
+
+    .img-menu{
+        width: 100%;
+    }
+
+    .book .bookres {
+        font-size: 50px;
+    }
+
+    .bookdiv{
+        flex-direction: column;
+    }
+
+    select {
+        margin: 30px;
+    }
+
+    input {
+        margin: 30px;
+    }
+
+    #btn-table {
+        width: 300px;
+    }
+}
+
+
+
+@media all and (max-width:500px){
+    html{
+        font-size: 50%;
+    }
+
+    section{
+        padding:1rem 5%;
+        padding-top: 5.5rem;
+    }
+
+    .icon {
+        right: 15px;
+        top: 10px;
+        font-size: 20px;
+    }
+
+    .name {
+        font-size: 15px;
+        
+    }
+
+    .logo {
+        width: 60px;
+        margin-left: 15px;
+        margin-top: 15px;
+        margin-right: 350px;
+    }
+
+    .topnav {
+        display: flex;
+        flex-direction: column;
+        top: 20px;
+        left: 0;
+        width: 100%;
+    }
+
+    .item {
+        font-size: 10px;
+    }
+
+    .namemobile{
+        display: none;
+    }
+
+    .imgmobile {
+        height: 400px;
+        margin-top: 15px;
+    }
+
+    p {
+        font-size: 25px;
+    }
+
+    .service-block {
+        flex-direction: column;
+    }
+
+    .pre-int {
+        text-align: center;
+        margin: 20px;
+        background-color: #fefef8;
+    }
+
+    .image {
+        margin-top: 25px;
+    }
+
+    .about .content{
+        margin: 3rem 0;
+    }
+
+    .img-menu{
+        width: 100%;
+    }
+
+    .order .row{
+        margin:1rem 2rem;
+    }
+
+    .book .bookres {
+        font-size: 25px;
+    }
+
+    .bookdiv{
+        flex-direction: column;
+    }
+
+    select {
+        margin: 15px;
+    }
+
+    input {
+        margin: 15px;
+    }
+
+    #btn-table {
+        width: 250px;
+    }
+
+    .img-category {
+        width: 190px;
+    }
+
+    .assortment-container {
+        padding: 30px 0 10px 10px;
+    }
+}
